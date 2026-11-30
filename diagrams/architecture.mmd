@@ -1,0 +1,8 @@
+flowchart LR
+    A["Natural-language request"] --> B["Query parser / guardrails"]
+    B --> C["Song catalog CSV"]
+    C --> D["Preference-based retrieval and scoring"]
+    D --> E["Ranked tracks with IDs and reasons"]
+    E --> F["Human review"]
+    G["Unit reliability checks"] --> B
+    G --> D
