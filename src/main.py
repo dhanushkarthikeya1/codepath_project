@@ -13,7 +13,7 @@ def main() -> int:
     parser.add_argument("query", nargs="*", help='request, e.g. "chill lofi for studying"')
     parser.add_argument("--limit", type=int, default=5, help="number of recommendations (default: 5)")
     args = parser.parse_args()
-    logging.basicConfig(level=logging.WARNING, format="%(levelname)s: %(message)s")
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     try:
         songs = load_songs(ROOT / "data" / "songs.csv")
         query = " ".join(args.query)
